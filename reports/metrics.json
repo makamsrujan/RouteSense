@@ -1,0 +1,42 @@
+{
+  "provenance": "ALL DATA SIMULATED; NOT EMPIRICAL DELIVERY PERFORMANCE",
+  "raw_deliveries": 120,
+  "raw_eta_messages": 124,
+  "unique_eta_messages": 123,
+  "analyzed_completed": 102,
+  "excluded_completed_unverified": 1,
+  "other_status_counts": {
+    "unfinished": 8,
+    "cancelled": 6,
+    "unresolved": 3
+  },
+  "overall": {
+    "n": 102,
+    "mean_signed_error_minutes": 4.608,
+    "mean_absolute_error_minutes": 7.784
+  },
+  "by_area": {
+    "Basavanagudi\u2013Jayanagar": {
+      "n": 51,
+      "mean_signed_error_minutes": 5.549,
+      "mean_absolute_error_minutes": 8.529
+    },
+    "RVCE\u2013Kengeri": {
+      "n": 51,
+      "mean_signed_error_minutes": 3.667,
+      "mean_absolute_error_minutes": 7.039
+    }
+  },
+  "by_mode": {
+    "bicycle": {
+      "n": 33,
+      "mean_signed_error_minutes": 4.939,
+      "mean_absolute_error_minutes": 6.758
+    },
+    "scooter": {
+      "n": 69,
+      "mean_signed_error_minutes": 4.449,
+      "mean_absolute_error_minutes": 8.275
+    }
+  }
+}

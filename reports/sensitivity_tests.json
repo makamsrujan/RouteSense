@@ -1,0 +1,44 @@
+[
+  {
+    "test": "Change one pickup ETA by -5 minutes",
+    "prediction": "Aggregate signed error increases by 5/n; MAE may change",
+    "before": {
+      "n": 102,
+      "mean_signed_error_minutes": 4.608,
+      "mean_absolute_error_minutes": 7.784
+    },
+    "after": {
+      "n": 102,
+      "mean_signed_error_minutes": 4.657,
+      "mean_absolute_error_minutes": 7.833
+    }
+  },
+  {
+    "test": "Express one ETA in seconds then normalize to minutes",
+    "prediction": "No change",
+    "before": {
+      "n": 102,
+      "mean_signed_error_minutes": 4.608,
+      "mean_absolute_error_minutes": 7.784
+    },
+    "after": {
+      "n": 102,
+      "mean_signed_error_minutes": 4.608,
+      "mean_absolute_error_minutes": 7.784
+    }
+  },
+  {
+    "test": "Duplicate an exact ETA message then deduplicate by content",
+    "prediction": "No change to delivery-level metrics",
+    "before": {
+      "n": 102,
+      "mean_signed_error_minutes": 4.608,
+      "mean_absolute_error_minutes": 7.784
+    },
+    "after": {
+      "n": 102,
+      "mean_signed_error_minutes": 4.608,
+      "mean_absolute_error_minutes": 7.784
+    }
+  }
+]
